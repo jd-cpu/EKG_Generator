@@ -1,0 +1,6 @@
+venv_ekg/
+*.npy
+*.pth
+*.zip
+__pycache__/
+.DS_Store
